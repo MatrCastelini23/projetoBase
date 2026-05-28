@@ -1,0 +1,2 @@
+
+Animal{nome='jorge', especie='macaco', qtd=1}

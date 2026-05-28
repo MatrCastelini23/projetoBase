@@ -1,0 +1,6 @@
+
+Produto{nome=pao'descricao='pao frances', preco=2.99, qtd=5}
+Produto{nome=arroz'descricao='soltinho', preco=29.0, qtd=9}
+Produto{nome=macarrao'descricao='renata', preco=5.99, qtd=9}
+Produto{nome=pao'descricao='pao de forma', preco=5.99, qtd=9}
+Produto{nome=Pao'descricao='Pao de forma', preco=4.9, qtd=99}
